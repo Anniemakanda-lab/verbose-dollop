@@ -1,0 +1,16 @@
+# Simple EHR system
+
+ehr = {}
+
+def add_patient(id, name, age, diagnosis):
+    ehr[id] = {"Name": name, "Age": age, "Diagnosis": diagnosis}
+
+def view_patient(id):
+    print(ehr.get(id, "Patient not found"))
+
+# Example
+add_patient(1, "John Doe", 30, "Flu")
+add_patient(2, "Jane Smith", 25, "Cold")
+
+view_patient(1)
+view_patient(2)
